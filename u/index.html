@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <title>Open in BuzzedUp</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0a0a0f;
+            color: #e0e0e0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container { width: 100%; max-width: 420px; padding: 48px 24px; text-align: center; }
+        .brand {
+            font-size: 14px; font-weight: 600; letter-spacing: 2px;
+            text-transform: uppercase; color: #ff3b81; margin-bottom: 20px;
+        }
+        h1 { font-size: 28px; font-weight: 700; color: #fff; letter-spacing: -0.5px; margin-bottom: 8px; word-break: break-all; }
+        p { font-size: 15px; color: #9a9aa8; margin-bottom: 28px; }
+        .btn {
+            display: block; width: 100%; padding: 15px 20px; margin-bottom: 12px;
+            border-radius: 14px; font-size: 16px; font-weight: 700; text-decoration: none;
+        }
+        .primary { background: #ff3b81; color: #fff; }
+        .secondary { background: rgba(255,255,255,0.06); color: #e0e0e0; border: 1px solid rgba(255,255,255,0.12); }
+        .footer { margin-top: 28px; font-size: 12px; color: #6b6b78; }
+        .footer a { color: #9a9aa8; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="brand">BuzzedUp</div>
+        <h1 id="title">Open in BuzzedUp</h1>
+        <p id="sub">See this profile in the BuzzedUp app.</p>
+        <a id="open" class="btn primary" href="buzzedup://">Open in BuzzedUp</a>
+        <a class="btn secondary" href="https://apps.apple.com/app/id6759876779">Get it on the App Store</a>
+        <a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.dylanhilly.AppBuzzedUp">Get it on Google Play</a>
+        <div class="footer"><a href="../">Privacy Policy</a> &middot; <a href="../terms.html">Terms</a></div>
+    </div>
+    <script>
+        (function () {
+            // ?u=<username> (current share links) or #<username>.
+            var raw = '';
+            try { raw = new URLSearchParams(window.location.search).get('u') || ''; } catch (e) {}
+            if (!raw) raw = (window.location.hash || '').replace(/^#/, '');
+            try { raw = decodeURIComponent(raw); } catch (e) {}
+            var username = String(raw).toLowerCase().replace(/^@/, '').replace(/[^a-z0-9_.]/g, '').slice(0, 30);
+            var appUrl = username ? 'buzzedup://u/' + username : 'buzzedup://';
+            document.getElementById('open').setAttribute('href', appUrl);
+            if (username) {
+                document.getElementById('title').textContent = '@' + username;
+                document.getElementById('sub').textContent = 'See @' + username + ' on BuzzedUp.';
+                document.title = '@' + username + ' on BuzzedUp';
+                // Try the app once; if it isn't installed the page stays with the store links.
+                setTimeout(function () { window.location.href = appUrl; }, 50);
+            }
+        })();
+    </script>
+</body>
+</html>

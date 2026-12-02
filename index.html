@@ -165,7 +165,7 @@
             <div class="brand">BuzzedUp</div>
             <h1>Privacy Policy</h1>
             <p class="subtitle">We keep it simple. Here's exactly what we collect and why.</p>
-            <span class="effective">Effective November 16, 2026</span>
+            <span class="effective">Effective December 2, 2026</span>
         </div>
 
         <div class="section">
@@ -195,6 +195,8 @@
                 <li><strong>Product analytics</strong> — we use PostHog to understand how the app is used, such as which screens and venues people open and which features they use. This includes an anonymous device identifier assigned by PostHog, and basic device and app-version information.</li>
                 <li><strong>Bars you view at night</strong> — between 5 PM and 2 AM, the app keeps a short list on your device of the bars whose pages you open. This list stays on your device and is not sent to us. The next day, the app may ask which of those bars you went to.</li>
                 <li><strong>Your answers</strong> — if you answer that question, we record the bar and whether you said you went, along with an anonymous identifier. Answers are self-reported and are used to understand how people use the app. You can dismiss the question.</li>
+                <li><strong>Buzz conversations</strong> — if you use Buzz, the in-app AI assistant, we process the messages you send and the replies it gives. To answer, Buzz uses live venue data and, when relevant, your username, points, sweepstakes tickets, approximate location (only if you already allowed location access), and which of your accepted friends are checked in tonight.</li>
+                <li><strong>Profile photo</strong> — if you upload one, your profile photo is shown to all BuzzedUp users next to your username. You can use one of the built-in icons instead.</li>
             </ul>
         </div>
 
@@ -214,6 +216,8 @@
                 <li>To improve app performance and fix bugs</li>
                 <li>To understand how the app is used and improve it (product analytics)</li>
                 <li>To ask, the morning after, which bars you visited</li>
+                <li>To answer your questions in Buzz, the in-app AI assistant</li>
+                <li>To check uploaded profile photos for safety before they are shown</li>
             </ul>
             <p>We do not use your data for advertising. We do not sell your data to third parties. Ever.</p>
         </div>
@@ -233,6 +237,8 @@
                 <li><strong>Anonymous user ID</strong> — persists as long as your app installation is active.</li>
                 <li><strong>Bars viewed at night</strong> — stored on your device only, not used after about four days, and removed if you uninstall the app.</li>
                 <li><strong>Analytics data and visit answers</strong> — retained as part of our analytics records. Analytics data is tied to a separate anonymous identifier and may not be linkable to your account.</li>
+                <li><strong>Buzz conversations</strong> — stored on your device until you start a new chat or uninstall the app. We keep a copy on our servers for 30 days to improve quality and prevent abuse, then delete it automatically.</li>
+                <li><strong>Profile photos</strong> — we keep only your current photo and delete it when you replace it, switch to an icon, or delete your account. A record of each photo safety check (result only, not the photo) is kept for 90 days.</li>
             </ul>
             <p>If you uninstall the app, your Firebase Anonymous Auth session ends. Historical activity data associated with your anonymous ID may remain in our database. You can request deletion of this data by contacting us (see Section 08).</p>
         </div>
@@ -244,7 +250,8 @@
             <h2>Artificial Intelligence</h2>
             <p>BuzzedUp uses AI to generate business insights for our venue partners. Aggregated, non-personally-identifiable venue data — such as check-in counts, vibe trends, and deal performance — may be processed by an AI service to produce analytics and recommendations for bar owners.</p>
             <p>This AI processing uses aggregated venue-level data, not individual user profiles. The AI does not make decisions about individual users, and no personal data is used to train AI models.</p>
-            <p>The consumer app does not include an AI chatbot or AI-generated content directed at users.</p>
+            <p><strong>Buzz.</strong> The app includes Buzz, an AI assistant that answers questions about bars, deals, events and your BuzzedUp activity. Your Buzz messages and the context needed to answer them (described in Section 02) are sent to Anthropic to generate a reply. Buzz can make mistakes, and live crowd information comes from BuzzedUp users. Buzz does not make decisions about you, and Anthropic does not use this data to train its models.</p>
+            <p><strong>Profile photo screening.</strong> Uploaded profile photos are checked by Anthropic's AI model for nudity, violence, hate and other policy violations before they are shown. Photos that fail are not stored.</p>
         </div>
 
         <hr class="divider">
@@ -256,11 +263,12 @@
             <ul>
                 <li><strong>Firebase / Google</strong> — database, anonymous authentication, file storage, and crash analytics. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
                 <li><strong>Mapbox</strong> — map display and location services. Your device location is sent to Mapbox to render the map. <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">Mapbox Privacy Policy</a></li>
-                <li><strong>Anthropic</strong> — AI processing for aggregated venue analytics and business insights. No individual user data is sent. <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
+                <li><strong>Anthropic</strong> — AI processing for Buzz (your Buzz messages and related app context), safety screening of uploaded profile photos, and aggregated venue analytics. Anthropic does not use this data to train its models. <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
                 <li><strong>Expo</strong> — app build, delivery, and push notification infrastructure. <a href="https://expo.dev/privacy" target="_blank" rel="noopener">Expo Privacy Policy</a></li>
                 <li><strong>Netlify</strong> — hosting and serverless functions for our venue management platform. <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">Netlify Privacy Policy</a></li>
                 <li><strong>Open-Meteo</strong> — weather data displayed on the map. Device coordinates may be sent to retrieve local weather. <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo Terms</a></li>
                 <li><strong>PostHog</strong> — product analytics. Receives app usage events and an anonymous device identifier. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></li>
+                <li><strong>Google Maps Platform</strong> — photos of venues shown in bar photo galleries. Our servers request venue photos from Google; when you view one, your device loads the image from Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
                 <li><strong>Apple Push Notification Service</strong> — delivers push notifications to iOS devices via Expo.</li>
             </ul>
             <p>We do not sell data to any of these services. Data is shared only as necessary to provide the app's functionality.</p>

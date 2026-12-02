@@ -144,6 +144,19 @@
             font-size: 13px;
         }
 
+        .important {
+            background: rgba(255, 59, 129, 0.08);
+            border-left: 3px solid #ff3b81;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 14px;
+        }
+
+        .important p {
+            color: #ddd;
+            margin-bottom: 0;
+        }
+
         @media (max-width: 600px) {
             .container {
                 padding: 40px 20px 60px;
@@ -155,6 +168,45 @@
                 font-size: 19px;
             }
         }
+
+        .section h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #e0e0e0;
+            margin: 24px 0 10px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 14px;
+        }
+
+        .section table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .section th,
+        .section td {
+            text-align: left;
+            vertical-align: top;
+            padding: 10px 12px;
+            border-bottom: 1px solid #1a1a24;
+            color: #bbb;
+        }
+
+        .section th {
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        .section td strong {
+            color: #e0e0e0;
+            font-weight: 600;
+        }
     </style>
 </head>
 <body>
@@ -164,179 +216,342 @@
             <div class="emoji">🍸</div>
             <div class="brand">BuzzedUp</div>
             <h1>Privacy Policy</h1>
-            <p class="subtitle">We keep it simple. Here's exactly what we collect and why.</p>
+            <p class="subtitle">What we collect, who can see it, and the choices you have.</p>
             <span class="effective">Effective December 2, 2026</span>
         </div>
 
+        <!-- 01 -->
         <div class="section">
             <div class="section-number">01</div>
             <h2>Who We Are</h2>
-            <p>BuzzedUp is a social bar discovery app that lets users check in at bars, report live vibes, and find tonight's drink deals. We are operated by BuzzedUp LLC.</p>
-            <p>Questions? Contact us at <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a></p>
+            <p>BuzzedUp is a social app for the bars around Ohio University in Athens, Ohio. You can see live vibes and tonight's deals at local bars, check in, post photos and threads, share stories, message friends, follow official bar and Greek chapter pages, earn points, and ask Buzz, our in-app assistant, about the night. BuzzedUp is available on the Apple App Store and Google Play.</p>
+            <p>BuzzedUp is operated by BuzzedUp LLC, Athens, Ohio ("BuzzedUp," "we," "us," or "our"). This Privacy Policy explains how we handle information in the BuzzedUp app, the BuzzedUp websites that link to this policy, and the BuzzedUp sweepstakes.</p>
+            <p>Questions? Email <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a>.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 02 -->
         <div class="section">
             <div class="section-number">02</div>
-            <h2>What We Collect</h2>
-            <p>We collect the minimum data needed to make the app work:</p>
-            <ul>
-                <li><strong>Location</strong> — used to show nearby bars and verify you're physically at a bar when checking in. Your precise location is sent to our map provider to display the map. We do not sell your location data.</li>
-                <li><strong>Anonymous user ID</strong> — a randomly generated ID (via Firebase Anonymous Auth) so your activity is linked to your account. No email or phone number required.</li>
-                <li><strong>Username</strong> — a display name you choose when you first use the app. This is visible to other users.</li>
-                <li><strong>Check-ins and vibes</strong> — the bar you checked into and the vibe tags you selected. These contribute to live venue activity visible to other users.</li>
-                <li><strong>Activity posts</strong> — messages you submit in venue activity feeds. These may be posted anonymously or with your username, based on your preference.</li>
-                <li><strong>Friends</strong> — if you connect with other users, we store your friend relationships. Your check-in activity may be visible to your friends.</li>
-                <li><strong>Deal ratings and poll votes</strong> — your ratings and votes on venue deals and polls.</li>
-                <li><strong>Badges</strong> — achievement data based on your activity within the app.</li>
-                <li><strong>Push notification token</strong> — a device identifier used to deliver push notifications. This token is stored so we can send you relevant updates.</li>
-                <li><strong>Device info</strong> — basic device and OS data collected automatically by Firebase for crash reporting and analytics.</li>
-                <li><strong>Product analytics</strong> — we use PostHog to understand how the app is used, such as which screens and venues people open and which features they use. This includes an anonymous device identifier assigned by PostHog, and basic device and app-version information.</li>
-                <li><strong>Bars you view at night</strong> — between 5 PM and 2 AM, the app keeps a short list on your device of the bars whose pages you open. This list stays on your device and is not sent to us. The next day, the app may ask which of those bars you went to.</li>
-                <li><strong>Your answers</strong> — if you answer that question, we record the bar and whether you said you went, along with an anonymous identifier. Answers are self-reported and are used to understand how people use the app. You can dismiss the question.</li>
-                <li><strong>Buzz conversations</strong> — if you use Buzz, the in-app AI assistant, we process the messages you send and the replies it gives. To answer, Buzz uses live venue data and, when relevant, your username, points, sweepstakes tickets, approximate location (only if you already allowed location access), and which of your accepted friends are checked in tonight.</li>
-                <li><strong>Profile photo</strong> — if you upload one, your profile photo is shown to all BuzzedUp users next to your username. You can use one of the built-in icons instead.</li>
-            </ul>
+            <h2>You Must Be 21 or Older</h2>
+            <div class="important">
+                <p>BuzzedUp is only for people who are 21 years of age or older. The app asks you to confirm your age before you can use it. We do not knowingly collect information from anyone under 21. See Section 12.</p>
+            </div>
         </div>
 
         <hr class="divider">
 
+        <!-- 03 -->
         <div class="section">
             <div class="section-number">03</div>
-            <h2>How We Use Your Data</h2>
+            <h2>Information We Collect</h2>
+            <p>BuzzedUp 2.0 is a social network. Social features are not anonymous: to post, comment, or send messages you need an account with a verified email address, a username, and a display name. You can still browse bars, vibes, and deals before you create an account; in that case we use a randomly generated account ID.</p>
+
+            <h3>Account information</h3>
             <ul>
-                <li>To show live bar activity and vibes to other users</li>
-                <li>To enforce check-in rules (distance verification, cooldown timers)</li>
-                <li>To display tonight's bar deals and poll results</li>
-                <li>To show your activity to friends you've connected with</li>
-                <li>To send you push notifications about relevant nightlife activity</li>
-                <li>To award badges based on your participation</li>
-                <li>To generate aggregated business insights for venue partners (see Section 05)</li>
-                <li>To improve app performance and fix bugs</li>
-                <li>To understand how the app is used and improve it (product analytics)</li>
-                <li>To ask, the morning after, which bars you visited</li>
-                <li>To answer your questions in Buzz, the in-app AI assistant</li>
-                <li>To check uploaded profile photos for safety before they are shown</li>
+                <li><strong>Email address and password</strong> — used to create and sign in to your account. Passwords are handled by our authentication provider (Google Firebase); we never see your password.</li>
+                <li><strong>Email verification status</strong> and the date your account was created.</li>
+                <li><strong>Account ID</strong> — a random identifier assigned to your account (including before you add an email).</li>
+                <li><strong>Age confirmation and terms acceptance</strong> — recorded on your device when you confirm you are 21 or older and accept our Terms.</li>
             </ul>
-            <p>We do not use your data for advertising. We do not sell your data to third parties. Ever.</p>
+
+            <h3>Profile information</h3>
+            <ul>
+                <li><strong>Display name and username</strong> (required to post).</li>
+                <li><strong>Optional profile details</strong> — bio, class year, organization, one link, and a profile photo or one of our built-in icons.</li>
+                <li><strong>Greek chapter affiliation</strong> (optional) — if you choose a chapter, it is shown publicly on your profile and you are counted as a member of that chapter in the app.</li>
+                <li><strong>Settings</strong> — for example whether your account is private, Ghost Mode, whether you accept message requests, your Close Friends list, blocked accounts, and notification preferences.</li>
+            </ul>
+
+            <h3>Content you create</h3>
+            <ul>
+                <li><strong>Posts and threads</strong> — photos (up to 10 per post), text (threads up to 1,000 characters with up to 4 photos), polls and your votes, quotes, reposts, captions, hashtags, @mentions, and an optional verified "Live at" bar tag.</li>
+                <li><strong>Interactions</strong> — likes, comments and replies, saves, follows and follow requests, and poll votes.</li>
+                <li><strong>Stories and Highlights</strong> — photo or text stories, who viewed them, and emoji reactions and replies.</li>
+                <li><strong>Venue activity</strong> — vibe tags, deal ratings, and deal poll votes.</li>
+                <li><strong>Chapter events</strong> — if you manage an official chapter page, the events you post.</li>
+                <li><strong>Reports and support requests</strong> you send us.</li>
+            </ul>
+            <p>When you post, send, or add a photo to a story, our servers re-encode it and remove embedded metadata such as the GPS location stored in the photo file.</p>
+
+            <h3>Messages</h3>
+            <ul>
+                <li><strong>Direct and group messages</strong> — text, photos, view-once photos, voice messages, shared posts and bars, reactions, replies to stories, and message requests.</li>
+                <li><strong>Message status</strong> — when you read a conversation and when you are typing. Other people in the conversation can see these read receipts and typing indicators.</li>
+            </ul>
+            <p>Messages are stored on our servers so they can be delivered to the people in the conversation. They are not end-to-end encrypted. We do not read your messages, except when a message is reported to us or when we need to investigate a safety issue or comply with the law (see Section 07).</p>
+
+            <h3>Location and check-ins</h3>
+            <ul>
+                <li><strong>Device location</strong> — if you allow location access, the app uses your location while you are using it to show nearby bars and to verify check-ins. We do not access your location in the background.</li>
+                <li><strong>Check-ins</strong> — when you check in, your coordinates are sent to our server only to confirm that you are within about 400 feet of the bar. We store the bar and the time of the check-in, not your coordinates.</li>
+                <li><strong>Your current bar</strong> — after you check in, the bar you are at is shared with your Friends in the app unless you turn on Ghost Mode (see Section 05).</li>
+            </ul>
+
+            <h3>Photos, camera, and microphone</h3>
+            <p>The app asks for access to your photo library, camera, or microphone only when you choose a feature that needs it: adding photos to a post, story, message, or profile; scanning a profile QR code; or recording a voice message. We only receive the photos and recordings you choose to share. BuzzedUp does not access your contacts.</p>
+
+            <h3>Device information and push notifications</h3>
+            <ul>
+                <li><strong>Push notification token</strong> — a device identifier used to deliver notifications if you allow them.</li>
+                <li><strong>Device and app information</strong> — device type, operating system, app version, and platform.</li>
+                <li><strong>IP address and request logs</strong> — our servers receive your IP address when the app contacts them. We use it for security, rate limiting, and fraud prevention.</li>
+                <li><strong>Information stored on your device</strong> — the app keeps some settings and caches on your phone (for example recent searches and your Buzz chat).</li>
+            </ul>
+
+            <h3>Usage analytics</h3>
+            <p>We use PostHog to understand how people use the app. PostHog receives events such as screens viewed, the app being opened or backgrounded, check-ins, bar pages opened, posts created, likes, follows, messages sent (the type of message only, never its content), searches (the length of the search and number of results, not the search text), together with a random analytics identifier assigned to your app installation and basic device and app-version information. We do not send your username, email, or message content to PostHog. Analytics are turned off in development builds.</p>
+            <p>Between 5 PM and 2 AM the app also keeps a short list, on your device only, of the bar pages you open. The next day it may ask which of those bars you went to. If you answer, we record your answer as an analytics event. You can dismiss the question.</p>
+
+            <h3>Buzz conversations</h3>
+            <p>If you use Buzz, the in-app AI assistant, we process the messages you send and the replies Buzz gives. To answer, Buzz uses live BuzzedUp venue information and, when relevant, your username, points, sweepstakes entries, and stats; your approximate location (rounded to about 30 feet, and only if you have already allowed location access); and which of your Friends are checked in tonight (never Friends in Ghost Mode).</p>
+
+            <h3>Safety and moderation information</h3>
+            <ul>
+                <li><strong>Screening results</strong> — whether content passed our automated screening and, if not, the category (for example "spam" or "harassment").</li>
+                <li><strong>Reports</strong> — reports you file or that are filed about you, including the reason and any details. When you report a direct message, a copy of that message is sent to our moderators.</li>
+                <li><strong>Enforcement records</strong> — content removals, account restrictions, and bans.</li>
+            </ul>
+
+            <h3>Points and sweepstakes</h3>
+            <ul>
+                <li><strong>Points records</strong> — points you earn and redeem, the activity that earned them, streaks, badges, weekly Top Posts results, and referral codes and who referred whom.</li>
+                <li><strong>Sweepstakes entries</strong> — your entries in each drawing and, if you win, your username and the email address on your account. If you use the free online entry form, the information you enter on the form. See Section 13.</li>
+            </ul>
         </div>
 
         <hr class="divider">
 
+        <!-- 04 -->
         <div class="section">
             <div class="section-number">04</div>
-            <h2>Data Retention</h2>
-            <p>Some data is temporary and some persists as part of your account:</p>
+            <h2>How We Use Information</h2>
             <ul>
-                <li><strong>Check-ins</strong> — stop contributing to live venue activity after approximately 2 hours.</li>
-                <li><strong>Vibe reports</strong> — stop contributing to live venue activity after approximately 2 hours.</li>
-                <li><strong>Activity posts</strong> — may be retained while the venue activity feed is active.</li>
-                <li><strong>Username, friends, and badges</strong> — persist as long as your account exists.</li>
-                <li><strong>Deal ratings</strong> — aggregated rating data may be retained for analytics purposes.</li>
-                <li><strong>Anonymous user ID</strong> — persists as long as your app installation is active.</li>
-                <li><strong>Bars viewed at night</strong> — stored on your device only, not used after about four days, and removed if you uninstall the app.</li>
-                <li><strong>Analytics data and visit answers</strong> — retained as part of our analytics records. Analytics data is tied to a separate anonymous identifier and may not be linkable to your account.</li>
-                <li><strong>Buzz conversations</strong> — stored on your device until you start a new chat or uninstall the app. We keep a copy on our servers for 30 days to improve quality and prevent abuse, then delete it automatically.</li>
-                <li><strong>Profile photos</strong> — we keep only your current photo and delete it when you replace it, switch to an icon, or delete your account. A record of each photo safety check (result only, not the photo) is kept for 90 days.</li>
+                <li>To create and secure your account, verify your email, and keep you signed in</li>
+                <li>To show your profile, posts, stories, comments, and messages to the people you choose</li>
+                <li>To build your Feed, search results, and suggested people (for example mutual follows, the same class year or organization)</li>
+                <li>To verify check-ins and "Live at" bar tags, show live vibes, and show Friends where their Friends are</li>
+                <li>To send push notifications you have turned on (see Section 09)</li>
+                <li>To award points, streaks, badges, and Top Posts bonuses and to run the sweepstakes</li>
+                <li>To answer your questions in Buzz</li>
+                <li>To screen content for safety, review reports, enforce our <a href="https://buzzedup.github.io/Privacy/terms.html">Terms of Service</a> and <a href="https://buzzedup.github.io/Privacy/safety.html">Child Safety Standards</a>, and prevent spam, fraud, and abuse</li>
+                <li>To give bar owners aggregated, non-identifying statistics about their venue (see Section 05)</li>
+                <li>To understand how the app is used, fix bugs, and improve BuzzedUp</li>
+                <li>To comply with the law and respond to valid legal requests</li>
             </ul>
-            <p>If you uninstall the app, your Firebase Anonymous Auth session ends. Historical activity data associated with your anonymous ID may remain in our database. You can request deletion of this data by contacting us (see Section 08).</p>
+            <div class="important">
+                <p>We do not sell your personal information. We do not share it for targeted advertising, and BuzzedUp does not show third-party ads.</p>
+            </div>
         </div>
 
         <hr class="divider">
 
+        <!-- 05 -->
         <div class="section">
             <div class="section-number">05</div>
-            <h2>Artificial Intelligence</h2>
-            <p>BuzzedUp uses AI to generate business insights for our venue partners. Aggregated, non-personally-identifiable venue data — such as check-in counts, vibe trends, and deal performance — may be processed by an AI service to produce analytics and recommendations for bar owners.</p>
-            <p>This AI processing uses aggregated venue-level data, not individual user profiles. The AI does not make decisions about individual users, and no personal data is used to train AI models.</p>
-            <p><strong>Buzz.</strong> The app includes Buzz, an AI assistant that answers questions about bars, deals, events and your BuzzedUp activity. Your Buzz messages and the context needed to answer them (described in Section 02) are sent to Anthropic to generate a reply. Buzz can make mistakes, and live crowd information comes from BuzzedUp users. Buzz does not make decisions about you, and Anthropic does not use this data to train its models.</p>
-            <p><strong>Profile photo screening.</strong> Uploaded profile photos are checked by Anthropic's AI model for nudity, violence, hate and other policy violations before they are shown. Photos that fail are not stored.</p>
+            <h2>Who Can See What</h2>
+
+            <h3>Your public profile</h3>
+            <p>Accounts are public by default. Anyone signed in to BuzzedUp can see your display name, username, profile photo or icon, bio, class year, organization, link, Greek chapter, badges, and follower, following, and post counts. These profile details are visible even if your account is private. Your profile can appear in search and in other people's suggested people.</p>
+
+            <h3>Public accounts</h3>
+            <p>If your account is public, anyone signed in to BuzzedUp can follow you and see the posts, threads, and stories you share with a public audience, along with the comments and likes on them.</p>
+
+            <h3>Private accounts</h3>
+            <p>If you make your account private, you approve who can follow you, and only approved followers can see your posts and stories. People who used BuzzedUp before version 2.0 keep their username and get a public profile; the first time they open version 2.0 they are asked whether to keep it public or make it private, and they can change this at any time in Settings.</p>
+
+            <h3>Friends and Close Friends</h3>
+            <p>When you and another person follow each other, you are Friends. You can share a post with Friends only, or a story with your Close Friends list only.</p>
+
+            <h3>Your location at bars</h3>
+            <ul>
+                <li><strong>Friends</strong> can see which bar you are checked in at (for example on the map and in Friends out tonight), and may get a "Friends out nearby" notification when you check in, unless you turn on <strong>Ghost Mode</strong>.</li>
+                <li><strong>"Live at" tags</strong> — if you tag a post or story as live at a bar, everyone who can see that post or story can see the tag.</li>
+                <li><strong>Chapter counts</strong> — if you list a Greek chapter, the Greek tab may show how many members of your chapter are out tonight. This is shown only as a number, never with names, only when at least 3 members are out, and members in Ghost Mode are not counted.</li>
+                <li>Check-ins also count toward each bar's live activity, which everyone can see as totals.</li>
+            </ul>
+
+            <h3>Interactions you make</h3>
+            <p>Comments, likes, reposts, and quotes you make on someone else's post can be seen by anyone who can see that post. The author of a story can see who viewed it and your reactions.</p>
+
+            <h3>Messages</h3>
+            <p>Messages can be seen by the people in the conversation. Messages from people who are not your Friends arrive as message requests, and you can turn requests off in Settings.</p>
+
+            <h3>Bar owners and official pages</h3>
+            <p>Bar owners who use our venue portal see only aggregated, non-identifying statistics, such as check-in and vibe totals, page views, and deal ratings. Official bar and Greek chapter pages are run by BuzzedUp, the bar, or chapter managers approved by BuzzedUp. Like any account, they can see the public interactions on their own posts (for example comments and who liked a post).</p>
+
+            <h3>The BuzzedUp team</h3>
+            <p>Authorized members of our team can access information when needed to run the service, review reports, keep people safe, and comply with the law.</p>
+
+            <h3>Legal requests and safety</h3>
+            <p>We may disclose information if we believe in good faith that it is required by law or legal process, or necessary to protect someone's safety, to prevent fraud or abuse, or to protect the rights of BuzzedUp or others. We report apparent child sexual exploitation to the National Center for Missing &amp; Exploited Children (NCMEC), as required by law. If BuzzedUp is involved in a merger, acquisition, or sale of assets, information may be transferred as part of that transaction, and this policy will continue to apply to it.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 06 -->
         <div class="section">
             <div class="section-number">06</div>
-            <h2>Third-Party Services</h2>
-            <p>BuzzedUp uses the following third-party services that may receive or process data:</p>
+            <h2>Service Providers</h2>
+            <p>We use these companies to run BuzzedUp. They process information on our behalf to provide their services to us:</p>
             <ul>
-                <li><strong>Firebase / Google</strong> — database, anonymous authentication, file storage, and crash analytics. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
-                <li><strong>Mapbox</strong> — map display and location services. Your device location is sent to Mapbox to render the map. <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">Mapbox Privacy Policy</a></li>
-                <li><strong>Anthropic</strong> — AI processing for Buzz (your Buzz messages and related app context), safety screening of uploaded profile photos, and aggregated venue analytics. Anthropic does not use this data to train its models. <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
-                <li><strong>Expo</strong> — app build, delivery, and push notification infrastructure. <a href="https://expo.dev/privacy" target="_blank" rel="noopener">Expo Privacy Policy</a></li>
-                <li><strong>Netlify</strong> — hosting and serverless functions for our venue management platform. <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">Netlify Privacy Policy</a></li>
-                <li><strong>Open-Meteo</strong> — weather data displayed on the map. Device coordinates may be sent to retrieve local weather. <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo Terms</a></li>
-                <li><strong>PostHog</strong> — product analytics. Receives app usage events and an anonymous device identifier. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></li>
-                <li><strong>Google Maps Platform</strong> — photos of venues shown in bar photo galleries. Our servers request venue photos from Google; when you view one, your device loads the image from Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-                <li><strong>Apple Push Notification Service</strong> — delivers push notifications to iOS devices via Expo.</li>
+                <li><strong>Google Firebase and Google Cloud</strong> — account sign-in, database, file storage for photos and voice messages, and the servers that run our social features, Buzz, and content screening. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></li>
+                <li><strong>Netlify</strong> — hosting for our venue portal and the servers that process check-ins, vibes, points, sweepstakes entries, and account deletion. <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener">Netlify Privacy Policy</a></li>
+                <li><strong>Anthropic</strong> — AI processing for Buzz and for safety screening of content (see Section 07). <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
+                <li><strong>Expo</strong> — app updates and push notification delivery. <a href="https://expo.dev/privacy" target="_blank" rel="noopener">Expo Privacy Policy</a></li>
+                <li><strong>Apple Push Notification service (APNs)</strong> — delivers notifications to iPhones. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+                <li><strong>Google Firebase Cloud Messaging (FCM)</strong> — delivers notifications to Android devices. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                <li><strong>Mapbox</strong> — map display. Your device loads map tiles from Mapbox, and the Mapbox software in the app may send Mapbox your device location and usage data under Mapbox's own policies. The app also sends Mapbox the public street addresses of Greek chapter houses (not your information) to place them on the map. <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">Mapbox Privacy Policy</a></li>
+                <li><strong>Google Places (Google Maps Platform)</strong> — venue photos in bar photo galleries. Our servers request the photos from Google; when you view one, your device loads the image from Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+                <li><strong>PostHog</strong> — product analytics (see Section 03). <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></li>
+                <li><strong>Open-Meteo</strong> — the current weather in Athens shown on the map. The app requests weather for Athens, not for your location; Open-Meteo receives your IP address. <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo Terms</a></li>
             </ul>
-            <p>We do not sell data to any of these services. Data is shared only as necessary to provide the app's functionality.</p>
+            <p>Apple and Google also process information when you download the app or use their stores, under their own privacy policies. Our service providers may process information in the United States and other countries.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 07 -->
         <div class="section">
             <div class="section-number">07</div>
-            <h2>Age Requirement</h2>
-            <p>BuzzedUp is intended for users who are 21 years of age or older. By using this app, you confirm that you meet the legal drinking age requirement in your jurisdiction. We do not knowingly collect data from users under 21.</p>
-            <p>If we become aware that a user under 21 has used the app, we will take steps to delete their associated data.</p>
+            <h2>AI Screening and the Buzz Assistant</h2>
+
+            <h3>Safety screening</h3>
+            <p>To keep BuzzedUp safe and legal, content is checked automatically, in most cases before other people can see it:</p>
+            <ul>
+                <li><strong>Automated AI screening</strong> — the text and photos of posts, threads, comments, caption edits, direct messages (text and photos), stories, story replies, chapter events, and profile photos are sent to Anthropic's AI service, which checks them against our rules (for example sexual content, anyone who appears underage, dangerous drinking, drunk driving, violence, hate, harassment, illegal drugs, and spam).</li>
+                <li><strong>Keyword filter</strong> — text, including display names, usernames, bios, and organization names, is also checked against a list of banned words.</li>
+                <li>Text messages between Friends are delivered right away after the keyword check and are checked by the AI service immediately after delivery; a message that fails is removed from the conversation and sent to our team for review. Message requests and all photos (in posts, stories, and messages) are checked before anyone else can see them.</li>
+                <li>Content that fails screening is not published, and photos that fail are deleted, except that a photo that appears to show a minor in a sexual or otherwise prohibited context is preserved securely for review and for reporting to the National Center for Missing &amp; Exploited Children as the law requires. If the AI service is unavailable, photos are not published; text may be published after the keyword check and is then queued for human review.</li>
+                <li>Voice messages are not screened automatically. Like all content, they can be reported.</li>
+                <li>Automated screening can make mistakes. It does not make decisions about your account on its own: account restrictions and bans are decided by our team.</li>
+            </ul>
+
+            <h3>Buzz</h3>
+            <p>Buzz is an AI assistant that answers questions about bars, deals, events, and your BuzzedUp activity. Your Buzz messages and the context needed to answer them (described in Section 03) are sent to Anthropic to generate a reply. Buzz can make mistakes, and live crowd information comes from BuzzedUp users. Buzz does not make decisions about you.</p>
+
+            <h3>How Anthropic handles this data</h3>
+            <p>Anthropic processes this content only to provide screening and Buzz replies to us. Under our agreement, Anthropic does not use this content to train its models.</p>
+            <p>If we offer AI-generated insights to bar owners in our venue portal, they are based only on aggregated venue statistics, never on individual users' profiles or content.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 08 -->
         <div class="section">
             <div class="section-number">08</div>
-            <h2>Your Rights</h2>
-            <p>Even though BuzzedUp uses anonymous authentication, data associated with your anonymous ID may constitute personal information under applicable privacy laws (such as CCPA or state privacy regulations).</p>
-            <p>You have the right to:</p>
-            <ul>
-                <li><strong>Request information</strong> — ask what data is associated with your account.</li>
-                <li><strong>Request deletion</strong> — ask us to delete all data associated with your anonymous user ID, including your username, check-in history, vibes, activity posts, friend connections, badges, deal ratings, and notification tokens.</li>
-                <li><strong>Opt out of notifications</strong> — disable push notifications through your device settings at any time.</li>
-            </ul>
-            <p>To exercise any of these rights, contact us at <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a>. Please include any information that helps us identify your account (such as your username). We will respond within 30 days.</p>
+            <h2>How Long We Keep Information</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Information</th><th>How long we keep it</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Account and profile</strong></td><td>Until you change it or delete your account.</td></tr>
+                        <tr><td><strong>Posts, threads, polls, comments, likes, reposts, and saves</strong></td><td>Until you delete them or delete your account.</td></tr>
+                        <tr><td><strong>Stories</strong> (and their viewer lists and reactions)</td><td>24 hours, then deleted, unless you added the story to a Highlight.</td></tr>
+                        <tr><td><strong>Highlights</strong></td><td>Until you remove them or delete your account.</td></tr>
+                        <tr><td><strong>Direct messages</strong> (text, photos, voice messages)</td><td>Until the sender unsends the message or the account is deleted. Deleting a chat removes it from your inbox only; the other people in the chat keep their copy.</td></tr>
+                        <tr><td><strong>View-once photos</strong></td><td>Each recipient can open the photo once, through a link that expires after 60 seconds. The photo file is deleted shortly after every recipient has opened it, or after 30 days if it is never opened (or earlier if the sender unsends it).</td></tr>
+                        <tr><td><strong>Live check-ins and vibes</strong></td><td>About 2 hours, then removed from live activity.</td></tr>
+                        <tr><td><strong>Check-in history</strong> (bar and time)</td><td>90 days, used for venue statistics, then deleted automatically.</td></tr>
+                        <tr><td><strong>Points, points history, streaks, badges, and referrals</strong></td><td>While your account exists.</td></tr>
+                        <tr><td><strong>Activity notifications</strong> (your in-app activity inbox)</td><td>90 days.</td></tr>
+                        <tr><td><strong>Buzz conversations</strong></td><td>On your device until you start a new chat or uninstall the app. We keep a copy on our servers for 30 days to improve quality and prevent abuse, then delete it automatically.</td></tr>
+                        <tr><td><strong>Screening records</strong> (result only, not the content)</td><td>90 days.</td></tr>
+                        <tr><td><strong>Content that fails screening</strong></td><td>Not published; photos are deleted right away.</td></tr>
+                        <tr><td><strong>Unfinished uploads</strong></td><td>Deleted within about 24 hours.</td></tr>
+                        <tr><td><strong>Retired bar chat messages</strong> (from versions before 2.0)</td><td>Deleted 30 days after they were posted.</td></tr>
+                        <tr><td><strong>Reports, and content under an open safety report or removed for violating our rules</strong></td><td>Up to 1 year for safety and legal purposes, or longer if the law requires it (for example, preservation connected to a report to NCMEC).</td></tr>
+                        <tr><td><strong>Security logs</strong> (IP addresses, rate limits, blocked accounts)</td><td>As long as needed to prevent fraud and abuse.</td></tr>
+                        <tr><td><strong>Sweepstakes records</strong></td><td>Entries in completed drawings are kept without your identity. Winner records are kept as long as needed for prize fulfillment, taxes, and legal compliance.</td></tr>
+                        <tr><td><strong>Usage analytics</strong></td><td>Kept by PostHog under our account settings. They are tied to a random analytics identifier, not your username or email.</td></tr>
+                        <tr><td><strong>Bars viewed at night</strong></td><td>On your device only, not used after about 4 days, and removed if you uninstall the app.</td></tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
 
         <hr class="divider">
 
+        <!-- 09 -->
         <div class="section">
             <div class="section-number">09</div>
-            <h2>Data Security</h2>
-            <p>We use industry-standard security measures to protect your data, including encrypted connections, secure authentication, and access controls on our database and storage systems. However, no method of electronic storage or transmission is 100% secure, and we cannot guarantee absolute security.</p>
+            <h2>Your Choices</h2>
+            <ul>
+                <li><strong>Private account</strong> — Profile &gt; Settings &gt; Private account. Only followers you approve can see your posts and stories.</li>
+                <li><strong>Ghost Mode</strong> — Profile &gt; Settings &gt; Ghost Mode. Hides the bar you are at from your Friends, stops "Friends out nearby" notifications about you, and leaves you out of chapter "out tonight" counts.</li>
+                <li><strong>Audience</strong> — choose Public or Friends for each post, and Close Friends for stories. You can delete your posts, comments, and stories, unsend messages, and turn off comments on your posts.</li>
+                <li><strong>Message requests</strong> — turn off message requests from people who are not your Friends.</li>
+                <li><strong>Blocking</strong> — a person you block cannot see your profile or content, find you, or message you.</li>
+                <li><strong>Notifications</strong> — turn each type on or off in Profile &gt; Settings &gt; Notifications (messages, comments, mentions, new followers, likes, Friends out nearby, and drawings and rewards), or turn off all notifications in your device settings.</li>
+                <li><strong>Location, photos, camera, and microphone</strong> — you can allow or deny these at any time in your device settings. Without location access you can still browse, but you cannot check in.</li>
+                <li><strong>Access, correction, and a copy of your data</strong> — you can edit your profile in the app. To request a copy of your data or ask a question about it, email <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a> from the email address on your account and include your username. We respond within 30 days.</li>
+                <li><strong>Deletion</strong> — delete your account at any time (see Section 10).</li>
+            </ul>
+            <p>Depending on where you live, you may have additional privacy rights under state law. We will honor requests as required by applicable law and will not discriminate against you for making one.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 10 -->
         <div class="section">
             <div class="section-number">10</div>
-            <h2>Data Breach Notification</h2>
-            <p>In the event of a data breach involving your personal information, we will notify affected users in accordance with applicable law, including Ohio's Security Breach Notification Act (ORC § 1349.19), which requires notification within 45 days of discovering a breach involving unencrypted personal information.</p>
+            <h2>Deleting Your Account</h2>
+            <p><strong>In the app:</strong> go to Profile &gt; Settings, scroll down, tap <strong>Delete account</strong>, and confirm. <strong>On the web:</strong> follow the instructions at <a href="https://buzzedupadmin.netlify.app/delete-account.html">buzzedupadmin.netlify.app/delete-account.html</a>, or email <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a> from the email address on your account with the subject "Delete my BuzzedUp account."</p>
+            <p>Deletion is permanent. When you delete your account, your sign-in, points and points history, sweepstakes entries in drawings that have not finished, check-in history, vibes, Buzz conversations, and profile photo are deleted immediately. Your profile, username, posts, comments, likes, follows, saved posts, stories and Highlights, activity, and direct messages are also removed immediately (usually within a minute). Direct (one-to-one) conversations are deleted for both people; in group chats your messages are erased and you are removed from the group.</p>
+            <p>We keep only what we need for safety and legal reasons, as described in Section 08: reports about you, content under an open safety report or removed for violating our rules, security logs, de-identified entries in completed drawings, and winner records if you won a drawing.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 11 -->
         <div class="section">
             <div class="section-number">11</div>
-            <h2>Changes to This Policy</h2>
-            <p>We may update this Privacy Policy as the app evolves. We will update the effective date at the top of this page. If we make material changes to how we handle your data, we will notify you through the app or other appropriate means. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+            <h2>Security</h2>
+            <p>We use encrypted connections, authenticated access, and access controls on our database and file storage. Posts, comments, stories, and messages are read and written only through our servers, which check who is allowed to see each item. No system is completely secure, and we cannot guarantee absolute security. Use a strong password that you do not use elsewhere.</p>
+            <p>If a security breach affects your personal information, we will notify you as required by applicable law, including Ohio's security breach notification law (Ohio Revised Code § 1349.19).</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 12 -->
         <div class="section">
             <div class="section-number">12</div>
-            <h2>Terms of Service</h2>
-            <p>Your use of BuzzedUp is also governed by our <a href="https://dylanhildreth0814-commits.github.io/buzzedup-privacy/terms.html">Terms of Service</a>. Please review them carefully.</p>
+            <h2>Children and Minors</h2>
+            <p>BuzzedUp is not for anyone under 21, including children. We do not knowingly collect information from anyone under 21. If we learn that someone under 21 is using BuzzedUp, we will close the account and delete its information, except what we must keep for safety or legal reasons. If you believe someone under 21 is using BuzzedUp, report the profile in the app or email <a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a>.</p>
+            <p>We have zero tolerance for child sexual abuse and exploitation. See our <a href="https://buzzedup.github.io/Privacy/safety.html">Child Safety Standards</a>.</p>
         </div>
 
         <hr class="divider">
 
+        <!-- 13 -->
         <div class="section">
             <div class="section-number">13</div>
+            <h2>Sweepstakes</h2>
+            <p>The BuzzedUp sweepstakes is governed by its <a href="https://buzzedup.github.io/Privacy/sweepstakes.html">Official Rules</a>. To redeem points for entries or claim the welcome entry you need an email address on your account. We use your entries, account email, and the information on the free online entry form to run the drawings, check eligibility, and contact winners. If you win, we announce only your BuzzedUp username in the app; we do not publish your legal name, email address, photo, or check-in history. We may need additional information from a winner (for example to confirm eligibility or for tax reporting) and use it only for that purpose.</p>
+        </div>
+
+        <hr class="divider">
+
+        <!-- 14 -->
+        <div class="section">
+            <div class="section-number">14</div>
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy as BuzzedUp changes. We will update the effective date at the top of this page, and if we make material changes we will tell you in the app or by other appropriate means before they take effect. If you keep using BuzzedUp after changes take effect, the updated policy applies.</p>
+            <p>Your use of BuzzedUp is also governed by our <a href="https://buzzedup.github.io/Privacy/terms.html">Terms of Service</a>.</p>
+        </div>
+
+        <hr class="divider">
+
+        <!-- 15 -->
+        <div class="section">
+            <div class="section-number">15</div>
             <h2>Contact Us</h2>
-            <p>Questions, concerns, or requests?</p>
+            <p>Questions, concerns, or privacy requests?</p>
             <p><a href="mailto:buzzedupapp@gmail.com">buzzedupapp@gmail.com</a></p>
+            <p style="margin-top: 20px; color: #666; font-size: 14px;">BuzzedUp LLC<br>Athens, Ohio</p>
         </div>
 
         <div class="footer">
